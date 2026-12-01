@@ -10,4 +10,8 @@ I'm keeping this one up as a reminder of where it all started.
 
 **Live:** https://mjzmartinez.github.io/old-portfolio-2020/
 
-Mharck Martinez
+Cheers,
+
+**Mharck Martinez**  
+8-figure entrepreneur  
+Agency & Community Founder
